@@ -1,6 +1,8 @@
 # Smart House Project
 
-A LabVIEW-based smart house automation project built around an Arduino Uno and multiple sensors and actuators. The system demonstrates smart-home functions such as automated lighting, temperature monitoring, fan control, and alert output through a LabVIEW interface.
+**EME 2401 – Experimental Methods Project**
+
+A LabVIEW-based smart house system built using Arduino and several sensing and control components. The project combines automated lighting, temperature monitoring, fan control, and alert functionality into one interactive smart-home prototype.
 
 ## Demo
 
@@ -10,60 +12,116 @@ A LabVIEW-based smart house automation project built around an Arduino Uno and m
 ### Preview 2
 ![Preview 2](preview2.jpeg)
 
-## Overview
+## Table of Contents
 
-This project explores the smart house concept by combining sensing, control, and automation into one system. It uses hardware components and LabVIEW programming to create an interactive home-automation prototype.
+- [Introduction](#introduction)
+- [Hardware](#hardware)
+- [Software](#software)
+- [Project Files](#project-files)
+- [Team Members](#team-members)
 
-## Features
+## Introduction
 
-- Temperature monitoring using an LM35 sensor
-- Light detection using an LDR
-- Servo motor control
-- Fan control through a transistor driver stage
-- Buzzer alert output
-- LabVIEW front panel and block diagram interface
+This project explores the concept of a smart house and the technologies used to design and build it. The system brings together automated lighting, climate control, security-related sensing, and energy management into a single environment.  
 
-## Hardware Used
+The goal of the project is to show how different hardware and software components can work together to create a cohesive smart-home experience. It also highlights the development process, the challenges encountered, and the solutions used to complete a fully functional smart house prototype.
 
-- Arduino Uno
-- LM35 temperature sensor
-- Servo motor
-- LDR (light-dependent resistor)
-- 2N2222A transistor
-- DC fan
-- PCB
-- Buzzer
-- 9V battery
+## Hardware
 
-## Software Used
+### 1. Arduino Uno
+- Microcontroller: ATmega328P
+- Operating voltage: 5V
+- Input voltage range: 7V to 12V via external supply
+- Digital I/O pins: 14
+- PWM pins: 6
+- Analog input pins: 6
+- Flash memory: 32KB
+- Clock speed: 16 MHz
+- USB interface for programming and communication
+- Reset button
+- Power LED
+- TX/RX LEDs
 
-- LabVIEW
-- Arduino programming
-- Front panel interface
+### 2. LM35 Temperature Sensor
+- Temperature range: -55°C to +150°C
+- Output voltage increases linearly with temperature at 10 mV/°C
+- Supply voltage: 4V to 30V
+- Low output impedance
+- Typical accuracy: ±0.5°C at room temperature
+- Calibrated directly in Celsius
+- Low self-heating
+- Common package types: TO-92, SOIC, TO-220
+- Three pins: VCC, Output, GND
+
+### 3. Servo Motor
+- Operating voltage: 4.8V to 6V
+- Torque: 1.8 kg-cm to 2.5 kg-cm
+- Speed: about 0.1 sec/60°
+- Dead band width: around 5 µs
+- Operating temperature range: -30°C to +60°C
+- Supports position control mode
+- Uses potentiometer feedback
+- Compact size
+- Standard three-pin connector
+- Controlled using PWM at 50 Hz
+
+### 4. LDR
+- Resistance changes according to light intensity
+- High resistance in darkness
+- Low resistance in bright light
+- Response time depends on lighting changes
+- Spectral sensitivity to different wavelengths
+- Temperature coefficient affects resistance variation
+- Power rating defines safe dissipation
+- Different physical package options
+- Used in automatic lighting and light-sensing applications
+
+### 5. 2N2222A Transistor
+- Type: NPN transistor
+- Maximum collector-base voltage: about 60V
+- Maximum collector-emitter voltage: about 30V
+- Maximum collector current: about 600mA to 800mA
+- DC current gain (hfe): typically 50 to 300
+- Power dissipation: about 500mW
+- Transition frequency: about 250MHz
+- Available in packages such as TO-92 and SOT-23
+
+### 6. DC Fan
+Used as an output device for cooling and temperature control.
+
+### 7. PCB
+Used to organize and connect the project circuitry.
+
+### 8. Buzzer
+Used for alert and notification output.
+
+### 9. 9V Battery
+Used as a power source for the project.
+
+## Software
+
+The software part of the project is built in **LabVIEW** and includes:
+- Front panel design
 - Block diagram logic
+
+The LabVIEW interface is used to monitor inputs and control outputs based on the system behavior.
 
 ## Project Files
 
+This repository includes the following LabVIEW VI files:
 - `FINAL PROJECT.vi`
 - `ldr Task 2 .vi`
 - `Smoke Sensor.vi`
 - `fan& leds &temp(task 1).vi`
 
-## How It Works
+## Team Members
 
-1. Sensors collect environmental data such as temperature and light level.
-2. Arduino processes the sensor input.
-3. LabVIEW displays the system status on the front panel.
-4. Outputs such as the fan, servo motor, buzzer, and LEDs are controlled based on the programmed logic.
+- Menna Elmenshawy
+- Roaa Ali
+- Raneen Mohammed
+- Lojanie Tarek
+- Veronica Abdelnour
 
-## Repository Structure
+## Project Report
 
-```text
-.
-├── FINAL PROJECT.vi
-├── ldr Task 2 .vi
-├── Smoke Sensor.vi
-├── fan& leds &temp(task 1).vi
-├── Final Project Report.doc
-├── preview1.jpeg
-└── preview2.jpeg
+The included report contains the full introduction, hardware descriptions, and software overview for the smart house project.
